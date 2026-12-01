@@ -1,11 +1,11 @@
 {
-  "generated": "2026-11-24T13:58:21Z",
+  "generated": "2026-12-01T08:58:04Z",
   "image": "pdfcraft",
   "tags": {
     "latest-aarch64": {
-      "app_version": "0.22.0",
+      "app_version": "0.23.1",
       "arch": "aarch64",
-      "generated": "2026-11-24T13:57:28Z",
+      "generated": "2026-12-01T08:57:20Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -252,7 +252,7 @@
               "MPL20"
             ],
             "name": "ca_root_nss",
-            "version": "3.132"
+            "version": "3.134"
           },
           {
             "licenses": [
@@ -266,7 +266,7 @@
               "BSD2CLAUSE"
             ],
             "name": "nginx",
-            "version": "1.30.6_18,3"
+            "version": "1.30.7_1,3"
           },
           {
             "licenses": [
@@ -287,7 +287,7 @@
               "BSD2CLAUSE"
             ],
             "name": "pkg",
-            "version": "2.9.2"
+            "version": "2.9.3"
           }
         ],
         "go": [],
