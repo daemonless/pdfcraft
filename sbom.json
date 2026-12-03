@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-01T11:03:22Z",
+  "generated": "2026-12-03T10:30:36Z",
   "image": "pdfcraft",
   "tags": {
     "latest-amd64": {
-      "app_version": "0.23.1",
+      "app_version": "0.23.2",
       "arch": "amd64",
-      "generated": "2026-12-01T11:02:50Z",
+      "generated": "2026-12-03T10:29:50Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
