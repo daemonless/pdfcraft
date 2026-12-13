@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-11T02:01:08Z",
+  "generated": "2026-12-13T23:43:55Z",
   "image": "pdfcraft",
   "tags": {
     "latest-amd64": {
       "app_version": "0.23.2",
       "arch": "amd64",
-      "generated": "2026-12-11T02:00:19Z",
+      "generated": "2026-12-13T23:43:21Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -273,7 +273,7 @@
               "BSD2CLAUSE"
             ],
             "name": "nginx",
-            "version": "1.30.8_5,3"
+            "version": "1.30.8_6,3"
           },
           {
             "licenses": [
